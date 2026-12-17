@@ -7,4 +7,13 @@ public class DashboardPage {
 
     public static final Target SALUDO = Target.the("saludo de bienvenida")
             .located(AppiumBy.id("lbl_bienvenida"));
+
+    public static final Target BOTON_ENVIAR = Target.the("botón Enviar paquete")
+            .located(AppiumBy.id("btn_enviar"));
+
+    public static final Target CAMPO_CODIGO = Target.the("campo Código de envío")
+            .located(AppiumBy.id("inp_codigo"));
+
+    public static final Target BOTON_RASTREAR = Target.the("botón Rastrear")
+            .located(AppiumBy.id("btn_rastrear"));
 }
