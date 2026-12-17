@@ -13,4 +13,13 @@ public class DetallePage {
 
     public static final Target BLOQUE_MAPA = Target.the("bloque del mapa de la ruta")
             .located(AppiumBy.id("bloque_mapa"));
+
+    public static final Target BOTON_ANULAR = Target.the("botón Anular envío")
+            .located(AppiumBy.id("btn_anular"));
+
+    public static final Target ERROR_ANULAR = Target.the("error de anulación")
+            .located(AppiumBy.id("err_anular"));
+
+    public static final Target BOTON_CONFIRMAR = Target.the("botón Aceptar del diálogo")
+            .located(AppiumBy.id("android:id/button1"));
 }
